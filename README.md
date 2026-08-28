@@ -1,3 +1,5 @@
+
+
 # Backup On The Go
 
 [RubyGems][1] | [RDocs][2]
@@ -19,7 +21,7 @@ with a prefix of `backup-on-the-go-`):
 
 Back up your personal repositories to a different account on BitBucket:
 
-    backup-on-the-go github_user:user_name_on_github bitbucket_user:user_name_on_github
+    backup-on-the-go github_user:user_name_on_github bitbucket_user:user_name_on_bitbucket
 
 Back up your organization repositories:
 
